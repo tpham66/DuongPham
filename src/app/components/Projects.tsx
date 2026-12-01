@@ -4,7 +4,7 @@ const projects = [
     {
         title: "FurMate",
         description: "Pet care app",
-        tag: ["Flutter", "Dart", "Firebase", "Firestore", "Cloudflare Workers", "Cloudflare R2"],
+        tag: ["Flutter", "Firebase", "Cloudflare", "Dart"],
         link: "https://github.com/tpham66/furmate",
     },
     {

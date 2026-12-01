@@ -2,6 +2,12 @@ import { motion } from "framer-motion";
 import { Button3D } from "./ui/button3d";
 const projects = [
     {
+        title: "FurMate",
+        description: "Pet care app",
+        tag: ["Flutter", "Dart", "Firebase", "Firestore", "Cloudflare Workers", "Cloudflare R2"],
+        link: "https://github.com/tpham66/furmate",
+    },
+    {
         title: "Personal Portfolio",
         description: "My personal portfolio website",
         tag: ["React", "TypeScript", "Tailwind CSS", "Vercel"],
@@ -12,12 +18,6 @@ const projects = [
         description: "A real-time webcam-based ASL translator",
         tag: ["Python", "React", "OpenCV", "MediaPipe", "scikit-learn"],
         link: "https://github.com/phungvg/Sign-Language-Translator",
-    },
-    {
-        title: "furmate",
-        description: "Pet daily routines management mobile app",
-        tag: ["Dart", "Firebase"],
-        link: "https://github.com/tpham66/furmate",
     },
     {
         title: "CivicConnect",
@@ -34,7 +34,7 @@ const projects = [
     {
         title: "Student Task Manager",
         description: "Student Task Manager mobile app",
-        tag: ["Dart", "Firebase"],
+        tag: ["Dart", "Flutter"],
         link: "https://github.com/acm-uic/student-task-manager-sig-mobile-dev",
     },
     {

@@ -20,41 +20,56 @@ export function Skills() {
                         Skills
                     </h1>
                     <div className="space-y-8 flex flex-row gap-10">
-
-                        {/* Languages */}
+                        
+                        {/* Programming Languages */}
                         <div className="flex flex-col items-start gap-4 w-fit">
                             <h3 className="gliding-text">Programming Languages</h3>
                             <div className="flex flex-col gap-3">
                                 <span className="skill">Python</span>
-                                <span className="skill">Dart</span>
-                                <span className="skill">JavaScript</span>
                                 <span className="skill">TypeScript</span>
+                                <span className="skill">JavaScript</span>
+                                <span className="skill">SQL</span>
+                                <span className="skill">Dart</span>
                                 <span className="skill">Java</span>
                                 <span className="skill">C/C++</span>
-                                <span className="skill">SQL</span>
                                 <span className="skill">Go</span>
                                 <span className="skill">Scala</span>
                             </div>
                         </div>
 
-                        {/* Frameworks / Tools */}
+                        {/* Frameworks & Libraries */}
                         <div className="flex flex-col items-start gap-4 w-fit">
-                            <h3 className="gliding-text">Frameworks & Tools</h3>
-                            <div className="flex flex-col gap-5">
+                            <h3 className="gliding-text">Frameworks & Libraries</h3>
+                            <div className="flex flex-col gap-3">
                                 <span className="skill">React</span>
                                 <span className="skill">Node.js</span>
-                                <span className="skill">Django</span>
-                                <span className="skill">Firebase</span>
-                                <span className="skill">Flutter</span>
-                                <span className="skill">TailwindCSS</span>
                                 <span className="skill">FastAPI</span>
+                                <span className="skill">Django</span>
+                                <span className="skill">Flutter</span>
+                                <span className="skill">Tailwind CSS</span>
                                 <span className="skill">MediaPipe</span>
                                 <span className="skill">scikit-learn</span>
                                 <span className="skill">OpenCV</span>
-                                <span className="skill">WorkOS</span>
-                                <span className="skill">Postman</span>
                             </div>
                         </div>
+
+                        {/* Cloud, Databases & Tools */}
+                        <div className="flex flex-col items-start gap-4 w-fit">
+                            <h3 className="gliding-text">Cloud, Databases & Tools</h3>
+                            <div className="flex flex-col gap-3">
+                                <span className="skill">Firebase</span>
+                                <span className="skill">Cloud Firestore</span>
+                                <span className="skill">Cloudflare Workers</span>
+                                <span className="skill">Cloudflare R2</span>
+                                <span className="skill">Azure Blob Storage</span>
+                                <span className="skill">SQLite</span>
+                                <span className="skill">WorkOS</span>
+                                <span className="skill">Grafana</span>
+                                <span className="skill">Postman</span>
+                                <span className="skill">Git & GitHub</span>
+                            </div>
+                        </div>
+
 
                     </div>
                 </div>

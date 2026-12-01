@@ -2,25 +2,30 @@ import { motion } from "framer-motion";
 
 const timeline = [
   {
-    year: "Aug 2022",
-    title: "Went to UIC",
+    year: "Aug 2022 - May 2026 (Chicago, IL)",
+    title: "Went to University of Illinois Chicago",
     desc: "Began my journey in Computer Science.",
   },
   {
-    year: "Jan 2025 - Present",
+    year: "Jan 2025 - May 2025 (Chicago, IL)",
     title: "Computer Specialist I",
     desc: "Started working at Educational Technology Lab, UIC.",
   },
   {
-    year: "May 2025 - Jun 2026",
+    year: "May 2025 - Jun 2026 (Chicago, IL)",
     title: "SWE Intern",
-    desc: "Interned for 1-search project, UI Health.",
+    desc: "Interned for 1-search project, UI Health, Chi.",
   },
   {
-    year: "May 2026",
+    year: "May 2026 (Chicago, IL)",
     title: "Graduation",
     desc: "Completing B.S. in Computer Science.",
   },
+  {
+    year: "Nov 2026 - Present (Chicago, IL)",
+    title: "IT Associate Support (Extra Help)",
+    desc: "Working at Oﬃce of Instructional Resource Development, UIC.",
+  }
 ];
 
 export function Experience() {

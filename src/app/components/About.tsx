@@ -12,7 +12,7 @@ const info = [
     title: "I AM_",
     description:
       `
-      Duong Thuy Pham
+      Thuy Duong Pham
       Preferred: Kyra
       She/Her
       `

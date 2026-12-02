@@ -1,5 +1,6 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
@@ -52,27 +53,59 @@ export function Navigation() {
         </div>
 
         {/* Mobile Navigation */}
-        {isOpen && (
-          <div className="lg:hidden py-4 border-t border-gray-400">
-            <div className="flex flex-col gap-4">
-              <button onClick={() => scrollToSection('about')} className="mobile-item">
-                [ABOUT]
-              </button>
-              <button onClick={() => scrollToSection('skills')} className="mobile-item">
-                [SKILLS]
-              </button>
-              <button onClick={() => scrollToSection('experience')} className="mobile-item">
-                [EXPERIENCE]
-              </button>
-              <button onClick={() => scrollToSection('projects')} className="mobile-item">
-                [PROJECTS]
-              </button>
-              <button onClick={() => scrollToSection('books')} className="mobile-item">
-                [BOOKS]
-              </button>
-            </div>
-          </div>
-        )}
+\        <AnimatePresence>
+          {isOpen && (
+            <motion.div
+              className="lg:hidden overflow-hidden"
+              initial={{ height: 0, opacity: 0 }}
+              animate={{ height: "auto", opacity: 1 }}
+              exit={{ height: 0, opacity: 0 }}
+              transition={{
+                duration: 0.4,
+                ease: "easeInOut",
+              }}
+            >
+              <div className="py-4 border-t border-gray-400">
+                <div className="flex flex-col gap-4">
+                  <button
+                    onClick={() => scrollToSection('about')}
+                    className="mobile-item"
+                  >
+                    [ABOUT]
+                  </button>
+
+                  <button
+                    onClick={() => scrollToSection('skills')}
+                    className="mobile-item"
+                  >
+                    [SKILLS]
+                  </button>
+
+                  <button
+                    onClick={() => scrollToSection('experience')}
+                    className="mobile-item"
+                  >
+                    [EXPERIENCE]
+                  </button>
+
+                  <button
+                    onClick={() => scrollToSection('projects')}
+                    className="mobile-item"
+                  >
+                    [PROJECTS]
+                  </button>
+
+                  <button
+                    onClick={() => scrollToSection('books')}
+                    className="mobile-item"
+                  >
+                    [BOOKS]
+                  </button>
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
     </nav>
   );

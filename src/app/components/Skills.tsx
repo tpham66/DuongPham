@@ -2,29 +2,34 @@ import { motion } from "framer-motion";
 
 export function Skills() {
     return (
-        <div className="skills page light">
+        <div className="skills light">
             <motion.section
                 id="skills"
-                className="py-20 light bg-pixel-space"
+                className="py-20 light bg-pixel-space page"
                 initial={{ opacity: 0, y: 80 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{once: false, amount: 0.4}}
+                viewport={{ once: false, amount: 0.4 }}
                 transition={{
                     duration: 0.5,
                     velocity: 100,
                 }}
             >
                 <div className="cross-layer"></div>
-                <div className="grid lg:grid-cols-[2fr_3fr] gap-20 lg:gap-12 items-center">
+
+                <div className="grid lg:grid-cols-[2fr_3fr] gap-8 lg:gap-12 items-center">
                     <h1 className="justify-start">
                         Skills
                     </h1>
-                    <div className="space-y-8 flex flex-row gap-10">
-                        
+
+                    <div className="space-y-8 flex flex-col lg:flex-row gap-6 lg:gap-10">
+
                         {/* Programming Languages */}
-                        <div className="flex flex-col items-start gap-4 w-fit">
-                            <h3 className="gliding-text">Programming Languages</h3>
-                            <div className="flex flex-col gap-3">
+                        <div className="flex flex-col items-start gap-4 w-full lg:w-fit">
+                            <h3 className="gliding-text">
+                                Programming Languages
+                            </h3>
+
+                            <div className="grid grid-cols-2 lg:flex lg:flex-col gap-3 w-full lg:w-auto">
                                 <span className="skill">Python</span>
                                 <span className="skill">TypeScript</span>
                                 <span className="skill">JavaScript</span>
@@ -38,9 +43,12 @@ export function Skills() {
                         </div>
 
                         {/* Frameworks & Libraries */}
-                        <div className="flex flex-col items-start gap-4 w-fit">
-                            <h3 className="gliding-text">Frameworks & Libraries</h3>
-                            <div className="flex flex-col gap-3">
+                        <div className="flex flex-col items-start gap-4 w-full lg:w-fit">
+                            <h3 className="gliding-text">
+                                Frameworks & Libraries
+                            </h3>
+
+                            <div className="grid grid-cols-2 lg:flex lg:flex-col gap-3 w-full lg:w-auto">
                                 <span className="skill">React</span>
                                 <span className="skill">Node.js</span>
                                 <span className="skill">FastAPI</span>
@@ -54,9 +62,12 @@ export function Skills() {
                         </div>
 
                         {/* Cloud, Databases & Tools */}
-                        <div className="flex flex-col items-start gap-4 w-fit">
-                            <h3 className="gliding-text">Cloud, Databases & Tools</h3>
-                            <div className="flex flex-col gap-3">
+                        <div className="flex flex-col items-start gap-4 w-full lg:w-fit">
+                            <h3 className="gliding-text">
+                                Cloud, Databases & Tools
+                            </h3>
+
+                            <div className="grid grid-cols-2 lg:flex lg:flex-col gap-3 w-full lg:w-auto">
                                 <span className="skill">Firebase</span>
                                 <span className="skill">Cloud Firestore</span>
                                 <span className="skill">Cloudflare Workers</span>
@@ -69,7 +80,6 @@ export function Skills() {
                                 <span className="skill">Git & GitHub</span>
                             </div>
                         </div>
-
 
                     </div>
                 </div>

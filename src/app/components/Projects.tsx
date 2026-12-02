@@ -47,10 +47,10 @@ const projects = [
 
 export function Projects() {
     return (
-        <div className="projects page dark">
+        <div className="projects dark">
             <motion.section
                 id="projects"
-                className="py-20 bg-pixel-space"
+                className="py-20 bg-pixel-space placeholder-green-200 page"
                 initial={{ opacity: 0, y: 80 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{once: false, amount: 0.3}}

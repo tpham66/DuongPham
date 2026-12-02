@@ -4,10 +4,10 @@ import type { Key } from "react";
 
 export function Books() {
   return (
-    <div className="books page dark">
+    <div className="books dark">
       <motion.section
         id="books"
-        className="py-20 bg-pixel-space"
+        className="py-20 bg-pixel-space page"
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{once: false, amount: 0.2}}

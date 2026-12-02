@@ -3,10 +3,10 @@ import { ChevronsDown } from "lucide-react";
 
 export function Hero() {
     return (
-        <div className="hero page dark">
+        <div className="hero dark">
             <motion.section
                 id="hero"
-                className="py-20 bg-pixel-space min-h-dvh"
+                className="py-20 bg-pixel-space min-h-dvh page"
                 initial={{ opacity: 0, y: 80 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{once: false, amount: 0.3}}

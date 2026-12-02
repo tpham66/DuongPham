@@ -2,38 +2,38 @@ import { motion } from "framer-motion";
 
 const timeline = [
   {
-    year: "Aug 2022 - May 2026 (Chicago, IL)",
+    year: "Aug 2022",
     title: "Went to University of Illinois Chicago",
     desc: "Began my journey in Computer Science.",
   },
   {
-    year: "Jan 2025 - May 2025 (Chicago, IL)",
+    year: "Jan 2025 - May 2026",
     title: "Computer Specialist I",
-    desc: "Started working at Educational Technology Lab, UIC.",
+    desc: "Started working at Educational Technology Lab, UIC, Chicago, IL.",
   },
   {
-    year: "May 2025 - Jun 2026 (Chicago, IL)",
+    year: "May 2025 - Jun 2025",
     title: "SWE Intern",
-    desc: "Interned for 1-search project, UI Health, Chi.",
+    desc: "Interned for 1-search project, UI Health, Chicago, IL.",
   },
   {
-    year: "May 2026 (Chicago, IL)",
+    year: "May 2026",
     title: "Graduation",
     desc: "Completing B.S. in Computer Science.",
   },
   {
-    year: "Nov 2026 - Present (Chicago, IL)",
+    year: "Nov 2026 - Present",
     title: "IT Associate Support (Extra Help)",
-    desc: "Working at Oﬃce of Instructional Resource Development, UIC.",
+    desc: "Working at Oﬃce of Instructional Resource Development, UIC, Chicago, IL.",
   }
 ];
 
 export function Experience() {
   return (
-    <div className="page experience light">
+    <div className="experience light">
       <motion.section
         id="experience"
-        className="py-20 bg-pixel-space"
+        className="py-20 bg-pixel-space page"
         initial={{ opacity: 0, y: 80 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{once: false, amount: 0.2}}
